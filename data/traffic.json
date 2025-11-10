@@ -1,0 +1,18 @@
+{
+  "routes": [
+    {
+      "id": "financial_ring",
+      "district": "financial",
+      "nodes": [[0, 0], [1, 0], [1, 1], [0, 1]],
+      "density": 0.8,
+      "speed_limit_kmh": 50
+    },
+    {
+      "id": "harbor_loop",
+      "district": "harbor",
+      "nodes": [[-1, -1], [-1, -2], [-2, -2], [-2, -1]],
+      "density": 0.6,
+      "speed_limit_kmh": 40
+    }
+  ]
+}

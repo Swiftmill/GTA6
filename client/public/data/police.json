@@ -1,0 +1,10 @@
+{
+  "tiers": [
+    {"stars": 0, "description": "no response", "units": []},
+    {"stars": 1, "description": "patrol cars", "units": ["patrol_car"]},
+    {"stars": 2, "description": "patrol pursuit", "units": ["patrol_car", "motor_unit"]},
+    {"stars": 3, "description": "swat vans", "units": ["patrol_car", "swat_van"]},
+    {"stars": 4, "description": "aerial support", "units": ["patrol_car", "swat_van", "heli_light"]},
+    {"stars": 5, "description": "military intervention", "units": ["armored_truck", "heli_gunship"]}
+  ]
+}

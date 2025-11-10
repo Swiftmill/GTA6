@@ -1,0 +1,6 @@
+{
+  "missions": [
+    {"id": "side_01", "title": "Courier Dash", "description": "Deliver packages under 3 minutes."},
+    {"id": "side_02", "title": "Street Race", "description": "Win the midnight sprint."}
+  ]
+}

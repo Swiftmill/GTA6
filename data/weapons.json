@@ -1,0 +1,24 @@
+{
+  "weapons": [
+    {"id": "pistol_9mm", "name": "Viper 9", "type": "pistol", "damage": 25, "rate_rpm": 400},
+    {"id": "pistol_heavy", "name": "Handcannon X", "type": "pistol", "damage": 45, "rate_rpm": 280},
+    {"id": "smg_01", "name": "Storm SMG", "type": "smg", "damage": 20, "rate_rpm": 750},
+    {"id": "smg_02", "name": "Pulse SMG", "type": "smg", "damage": 22, "rate_rpm": 680},
+    {"id": "ar_01", "name": "Tempest AR", "type": "rifle", "damage": 32, "rate_rpm": 600},
+    {"id": "ar_02", "name": "Cascade AR", "type": "rifle", "damage": 28, "rate_rpm": 720},
+    {"id": "shotgun_01", "name": "Hammer SG", "type": "shotgun", "damage": 70, "rate_rpm": 90},
+    {"id": "shotgun_02", "name": "Tidebreaker", "type": "shotgun", "damage": 80, "rate_rpm": 75},
+    {"id": "sniper_01", "name": "Spectre LR", "type": "sniper", "damage": 95, "rate_rpm": 50},
+    {"id": "launcher_01", "name": "Quake RPG", "type": "launcher", "damage": 150, "rate_rpm": 30},
+    {"id": "melee_bat", "name": "Alloy Bat", "type": "melee", "damage": 20, "rate_rpm": 120},
+    {"id": "melee_knife", "name": "Nightblade", "type": "melee", "damage": 35, "rate_rpm": 140},
+    {"id": "melee_pipe", "name": "Ruststeel Pipe", "type": "melee", "damage": 28, "rate_rpm": 110},
+    {"id": "melee_hammer", "name": "Impact Hammer", "type": "melee", "damage": 40, "rate_rpm": 80},
+    {"id": "melee_wrench", "name": "Torque Wrench", "type": "melee", "damage": 22, "rate_rpm": 100},
+    {"id": "melee_machete", "name": "Jungle Cleaver", "type": "melee", "damage": 45, "rate_rpm": 90},
+    {"id": "melee_crowbar", "name": "Pryforce", "type": "melee", "damage": 30, "rate_rpm": 95},
+    {"id": "melee_axe", "name": "Responder Axe", "type": "melee", "damage": 55, "rate_rpm": 70},
+    {"id": "melee_staff", "name": "Telescopic Baton", "type": "melee", "damage": 18, "rate_rpm": 150},
+    {"id": "melee_chain", "name": "Linklash", "type": "melee", "damage": 25, "rate_rpm": 130}
+  ]
+}

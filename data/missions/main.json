@@ -1,0 +1,24 @@
+{
+  "missions": [
+    {
+      "id": "main_01",
+      "title": "Neon Arrival",
+      "description": "Meet the fixer at the docks and secure a getaway car.",
+      "objectives": [
+        {"id": "reach_docks", "type": "travel", "description": "Travel to Harborline docks."},
+        {"id": "secure_car", "type": "interact", "description": "Steal the marked getaway car."},
+        {"id": "deliver", "type": "travel", "description": "Deliver the car to the safehouse."}
+      ]
+    },
+    {
+      "id": "main_02",
+      "title": "Signal Boost",
+      "description": "Install signal boosters across the financial district.",
+      "objectives": [
+        {"id": "collect_parts", "type": "collect", "description": "Collect booster components."},
+        {"id": "install", "type": "interact", "description": "Install boosters on rooftops."},
+        {"id": "escape", "type": "escape", "description": "Evade the responding patrols."}
+      ]
+    }
+  ]
+}

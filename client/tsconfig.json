@@ -1,0 +1,14 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": "./src",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "paths": {
+      "@core/*": ["core/*"],
+      "@data/*": ["../data/*"],
+      "@ui/*": ["ui/*"]
+    }
+  },
+  "include": ["src"],
+  "references": []
+}

@@ -1,0 +1,25 @@
+{
+  "city": {
+    "name": "Neon Shores",
+    "size_km": 8,
+    "districts": [
+      {
+        "id": "financial",
+        "name": "Financial Spire",
+        "style": "skyscrapers",
+        "traffic_profile": "downtown"
+      },
+      {
+        "id": "harbor",
+        "name": "Harborline",
+        "style": "docklands",
+        "traffic_profile": "industrial"
+      }
+    ]
+  },
+  "weather_cycle": ["clear", "rain", "fog", "storm"],
+  "day_night": {
+    "sunrise": 6.5,
+    "sunset": 20.2
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "vehicles": [
+    {"id": "coupe_01", "name": "Aurora S", "class": "car", "max_speed_kmh": 220, "gears": 6},
+    {"id": "sedan_01", "name": "Metroline", "class": "car", "max_speed_kmh": 200, "gears": 5},
+    {"id": "suv_01", "name": "Vanguard", "class": "car", "max_speed_kmh": 190, "gears": 6},
+    {"id": "muscle_01", "name": "Torque G", "class": "car", "max_speed_kmh": 240, "gears": 6},
+    {"id": "hyper_01", "name": "Phantom GT", "class": "car", "max_speed_kmh": 310, "gears": 7},
+    {"id": "moto_01", "name": "Viper 900", "class": "motorcycle", "max_speed_kmh": 260, "gears": 6},
+    {"id": "moto_02", "name": "Arc Swift", "class": "motorcycle", "max_speed_kmh": 240, "gears": 6},
+    {"id": "boat_01", "name": "Wavecutter", "class": "boat", "max_speed_kmh": 120, "gears": 4},
+    {"id": "heli_01", "name": "Skywatch", "class": "helicopter", "max_speed_kmh": 280, "gears": 0},
+    {"id": "truck_01", "name": "Haulmaster", "class": "truck", "max_speed_kmh": 160, "gears": 8}
+  ]
+}
